@@ -1,0 +1,3 @@
+**After a while of cluttering your inventory with thaumium bolts and primal bolts, you've grown tired. You've decided to take another peek at the Crimson Rangers, and watch them in action; you've observed them rapidly switch bolts, through the use of a bag on their belt. Using your prior information, you're positive you can recreate this.**
+
+_This research is unlocked after researching primal bolts. It can hold up to 7 different types of bolts, as well as a stack of each. Cycle between bolts by using the left bracket ([) and the right bracket (]). This is meant to be storage for the primal bolts as well as the main form of bolts that a person will use._
