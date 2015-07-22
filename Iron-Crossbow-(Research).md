@@ -3,4 +3,4 @@
 **However, in order to use this crossbow, you will need some ammunition. An iron bolt would suffice, for now.**
 
 
-_This is like a stronger and faster bow. The iron bolt deals 10 damage, but the iron crossbow has a 0.75x multiplier on damage. This means the iron bolt only deals 7 1/2 damage, or approximately three and a half hearts. Much like arrows, bolts that hit the ground or walls can be picked up._
+_This is a stronger and faster bow. The iron bolt deals 10 damage, but the iron crossbow has a 0.75x multiplier on damage. This means the iron bolt only deals 7 1/2 damage, or approximately three and a half hearts. Much like arrows, bolts that hit the ground or walls can be picked up. The iron crossbow itself has 300 durability, is as enchantable as iron, and can get the same enchants a bow has._
