@@ -1,0 +1,5 @@
+**Of course, who would a mad scientist be if they didn't go to their extremes? You're fairly certain that this throbbing, warm metal could be used... no, you're absolutely sure. You will use it. Despite your laughable fellow thaumaturges running in fear, you're doing it anyway. You're making a Voidmetal crossbow.**
+
+**Perhaps you have crossed a line... no matter. Lines are meant to be crossed. You're also capable of making Voidmetal Bolts, you know it.**
+
+_This research is only unlockable after researching the thaumium crossbow, and having made voidmetal itself. It does 1.25x damage. A voidmetal bolt does 15 damage, or 7 1/2 hearts. A voidmetal crossbow firing a voidmetal bolt is enough to kill an unarmed zombie or skeleton, along with spiders and creepers. It has 400 durability as well, like the thaumium crossbow, and has the same self-repairing ability the other voidmetal items do. It has the same enchantability as voidmetal, as well._ 
