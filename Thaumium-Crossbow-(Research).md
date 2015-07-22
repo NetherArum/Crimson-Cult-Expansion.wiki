@@ -2,6 +2,6 @@
 
 **Additionally, you have upgraded your Iron Bolts to Thaumium Bolts. It was a logical choice, after making a better crossbow.**
 
-_This crossbow has a 1x damage modifier. Thaumium bolts do 12 damage, or 6 hearts. The crossbow has 400 durability and is enchantable with the same enchants a regular bow has.__   
+_You unlock this research after researching the iron crossbow. This crossbow has a 1x damage modifier. Thaumium bolts do 12 damage, or 6 hearts. The crossbow has 400 durability and is enchantable with the same enchants a regular bow has.__   
 
  
